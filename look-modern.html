@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en-NZ">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src * data: blob:; media-src data:; connect-src 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pop Top Coffee Cart, Christchurch | Rad Roasting Co</title>
+<meta name="description" content="The Pop Top is Rad Roasting Co's mobile coffee cart in Christchurch: bold brews, Scoundrel tacos and event bookings. Call 022 464 0974.">
+<link rel="canonical" href="https://www.radroastingco.nz/the-pop-top">
+<meta name="theme-color" content="#00354a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rad Roasting Co">
+<meta property="og:title" content="The Pop Top Coffee Cart, Christchurch | Rad Roasting Co">
+<meta property="og:description" content="She's not your average coffee cart. Rad Roasting Co brews on wheels at festivals, gigs, markets and corners of Christchurch.">
+<meta property="og:url" content="https://www.radroastingco.nz/the-pop-top">
+<meta property="og:image" content="assets/hero.jpg">
+<meta property="og:image:alt" content="The Pop Top, Rad Roasting Co's orange and yellow striped coffee cart, set up with a Rad Roasting Co coffee flag">
+<meta property="og:locale" content="en_NZ">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Rad Roasting Co",
+  "alternateName": "The Pop Top",
+  "description": "Welcome to Rad Roasting Co, where the brews are bold, the vibes are high and the grind is anything but ordinary.",
+  "url": "https://www.radroastingco.nz/the-pop-top",
+  "logo": "assets/logo.png",
+  "image": "assets/hero.jpg",
+  "telephone": "+64 22 464 0974",
+  "email": "hello@radroastingco.nz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "375 St Asaph Street",
+    "addressLocality": "Christchurch",
+    "addressCountry": "NZ"
+  },
+  "areaServed": "Christchurch",
+  "sameAs": [
+    "https://www.facebook.com/105133275563467",
+    "https://www.instagram.com/radroastingco"
+  ]
+}
+</script>
+<style>
+:root{
+  --navy:#033549;
+  --navy-deep:#022839;
+  --gold:#f7ae39;
+  --orange:#dc420c;
+  --sky:#abcfdd;
+  --ink:#282626;
+  --cream:#fcf6ed;
+  --white:#ffffff;
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Source Sans 3", Arial, Helvetica, sans-serif;
+  --wrap:1180px;
+  --radius:4px;
+  --shadow:0 18px 40px -18px rgba(2,30,43,.45);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:1.125rem;line-height:1.7;color:var(--ink);background:var(--cream);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0 0 .6em;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0 0 1.1em}
+:focus-visible{outline:3px solid var(--focus,var(--gold));outline-offset:3px;border-radius:2px}
+.light{--focus:var(--navy)}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 1.5rem}
+.skip{position:absolute;left:1rem;top:-100px;background:var(--gold);color:var(--navy);padding:.75rem 1rem;font-weight:700;z-index:100;text-decoration:none}
+.skip:focus{top:1rem}
+.eyebrow{display:inline-block;font-family:var(--sans);font-weight:700;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:1rem}
+.light .eyebrow{color:var(--orange)}
+.dark .eyebrow{color:var(--gold)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:.75rem 1.5rem;border-radius:var(--radius);font-family:var(--sans);font-weight:700;font-size:1.05rem;text-decoration:none;border:2px solid transparent;transition:background-color .2s, color .2s, border-color .2s, transform .2s;line-height:1.2;text-align:center}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-gold{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.btn-gold:hover{background:#f9c368;border-color:#f9c368;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn-navy{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.btn-navy:hover{background:var(--navy-deep);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:var(--white)}
+.btn-row{display:flex;flex-wrap:wrap;gap:.85rem}
+
+/* Stripe motif from The Pop Top cart */
+.stripes{height:14px;background:linear-gradient(to bottom,var(--gold) 0 33%,#f3801a 33% 66%,var(--orange) 66% 100%)}
+.stripes.thin{height:8px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--white);box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:80px}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;min-height:44px}
+.brand img{width:56px;height:56px}
+.brand-text{font-family:var(--serif);font-weight:600;font-size:1.2rem;line-height:1.1;color:var(--white);white-space:nowrap}
+.brand-text small{display:block;font-family:var(--sans);font-weight:600;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:.2rem}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem}
+.nav a{display:flex;align-items:center;min-height:44px;padding:0 .85rem;text-decoration:none;color:#e8f2f7;font-weight:600;font-size:1rem;border-radius:var(--radius)}
+.nav a:hover{color:var(--gold)}
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.header-cta{padding:.6rem 1.1rem;font-size:1rem}
+.menu-toggle{display:none;align-items:center;justify-content:center;width:48px;height:48px;background:transparent;border:2px solid rgba(255,255,255,.4);border-radius:var(--radius);color:var(--white);cursor:pointer;padding:0}
+.menu-toggle svg{width:24px;height:24px}
+.menu-toggle .icon-close{display:none}
+.menu-toggle[aria-expanded="true"] .icon-open{display:none}
+.menu-toggle[aria-expanded="true"] .icon-close{display:block}
+
+/* Hero */
+.hero{background:var(--navy);color:var(--white);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% -40% auto;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(247,174,57,.14),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:3.5rem;align-items:center;padding:4.5rem 0 5rem;position:relative}
+.hero h1{font-size:clamp(2.2rem,5vw,3.9rem);font-weight:700;color:var(--white);margin-bottom:.45em}
+.hero h1 em{font-style:italic;color:var(--gold);font-weight:600}
+.hero-lead{font-size:1.2rem;color:#d5e7ef;max-width:34em;margin-bottom:1.8rem}
+.hero-note{margin:1.4rem 0 0;font-size:1rem;color:var(--sky)}
+.hero-note a{color:var(--gold);font-weight:600}
+.hero-figure{margin:0;justify-self:end;max-width:908px;width:100%}
+.hero-frame{position:relative;margin-right:18px}
+.hero-frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--gold);border-radius:var(--radius)}
+.hero-frame img{position:relative;width:100%;border-radius:var(--radius);box-shadow:0 30px 60px -25px rgba(0,0,0,.6)}
+.hero-figure figcaption{margin-top:2.25rem;padding-left:18px;font-size:1rem;color:var(--sky);font-style:italic;font-family:var(--serif)}
+
+/* Sections */
+.section{padding:6rem 0}
+.section-head{max-width:46rem;margin-bottom:3rem}
+.section h2{font-size:clamp(1.95rem,3.6vw,2.9rem)}
+.light h2{color:var(--navy)}
+.dark{background:var(--navy);color:#e2eef4}
+.dark h2,.dark h3{color:var(--white)}
+.bg-white{background:var(--white)}
+.lead{font-size:1.25rem;font-family:var(--serif);font-style:italic;color:var(--navy);line-height:1.5}
+.dark .lead{color:var(--gold)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:4rem;align-items:center}
+.about-figure{margin:0}
+.about-figure img{width:100%;border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-figure figcaption{margin-top:.9rem;font-size:.95rem;color:#5a5656}
+.pull{border-left:4px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0 0;font-family:var(--serif);font-size:1.3rem;font-style:italic;color:var(--navy);line-height:1.45}
+
+/* Brews */
+.brews-grid{display:grid;grid-template-columns:minmax(0,409px) 1fr;gap:4rem;align-items:center}
+.brews-figure{margin:0 0 0 14px;position:relative}
+.brews-figure::after{content:"";position:absolute;left:-14px;bottom:-14px;width:55%;height:55%;background:var(--gold);z-index:0;border-radius:var(--radius)}
+.brews-figure img{position:relative;z-index:1;width:100%;border-radius:var(--radius);box-shadow:var(--shadow)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem}
+.card{background:var(--cream);border:1px solid #ebdfca;border-top:4px solid var(--orange);border-radius:var(--radius);padding:1.6rem 1.5rem}
+.card h3{font-size:1.35rem;color:var(--navy);margin-bottom:.4em}
+.card p{margin:0;font-size:1.05rem}
+
+/* Where */
+.where-intro{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.where-intro h2{margin-bottom:0}
+.where-intro p{margin:0}
+.events-label{font-family:var(--sans);font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);font-weight:700;margin:0 0 1.1rem}
+.events{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.event{position:relative;background:rgba(255,255,255,.04);border:1px solid rgba(171,207,221,.28);border-radius:var(--radius);padding:1.75rem 1.5rem 1.6rem;overflow:hidden}
+.event::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(to right,var(--gold),var(--orange))}
+.event-num{display:block;font-family:var(--serif);font-size:2.4rem;font-weight:500;color:var(--gold);line-height:1;margin-bottom:1rem}
+.event h3{font-size:1.4rem;margin:0}
+.where-foot{margin-top:2.75rem;display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem}
+.where-foot p{margin:0;color:#d5e7ef}
+
+/* Book */
+.book{background:var(--cream);text-align:center;position:relative}
+.book-inner{max-width:46rem;margin:0 auto}
+.book-badge{width:120px;height:120px;margin:0 auto 1.75rem;filter:drop-shadow(0 10px 18px rgba(3,53,73,.25))}
+.book .btn-row{justify-content:center;margin-top:2rem}
+.book-list{list-style:none;padding:0;margin:1.5rem auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem}
+.book-list li{background:var(--white);border:1px solid #e8d8bf;border-radius:999px;padding:.35rem 1rem;font-weight:600;color:var(--navy);font-size:1rem}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.c-card{background:var(--white);border-radius:var(--radius);padding:1.9rem 1.6rem;box-shadow:0 1px 0 #e8d8bf,0 14px 30px -22px rgba(2,30,43,.4);border-top:4px solid var(--gold)}
+.c-card h3{font-size:1.35rem;color:var(--navy);margin-bottom:.7rem}
+.c-card p{font-size:1.05rem;margin-bottom:.8rem}
+.c-card p:last-child{margin-bottom:0}
+.c-card address{font-style:normal}
+.c-link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px;word-break:break-word}
+.c-link:hover{color:var(--orange)}
+.c-big{font-family:var(--serif);font-size:1.5rem;font-weight:600}
+.c-small{font-size:.95rem;color:#5a5656}
+.email-list{list-style:none;margin:0;padding:0}
+.email-list li{margin:0}
+.social{display:flex;flex-wrap:wrap;gap:.6rem}
+.social a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.5rem 1rem;border:2px solid var(--navy);border-radius:var(--radius);text-decoration:none;font-weight:700;color:var(--navy)}
+.social a:hover{background:var(--navy);color:var(--white)}
+.social svg{width:20px;height:20px}
+.c-wide{grid-column:span 2}
+
+/* Footer */
+.site-footer{background:var(--navy-deep);color:#cde1ea;padding:3.5rem 0 2rem;font-size:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;align-items:start}
+.footer-brand{display:flex;gap:1rem;align-items:center}
+.footer-brand img{width:72px;height:72px;flex:none}
+.footer-tag{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--gold);margin:0;text-wrap:balance}
+.site-footer h2{font-family:var(--sans);font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:.8rem;font-weight:700}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:#e8f2f7}
+.site-footer li a:hover{color:var(--gold)}
+.footer-bottom{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid rgba(171,207,221,.2);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;font-size:.95rem;color:#b6d2df}
+.footer-bottom p{margin:0}
+
+/* Responsive */
+@media (max-width:1080px){
+  .events{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr 1fr}
+  .c-wide{grid-column:span 2}
+}
+@media (max-width:920px){
+  .menu-toggle{display:inline-flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--navy);border-top:1px solid rgba(171,207,221,.2);box-shadow:0 20px 30px -20px rgba(0,0,0,.5);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.75rem 1.5rem 1.25rem;gap:0}
+  .nav a{min-height:52px;font-size:1.1rem;border-bottom:1px solid rgba(171,207,221,.14);border-radius:0;padding:0 .25rem}
+  .hero-grid{grid-template-columns:1fr;gap:2.75rem;padding:3.25rem 0 4rem}
+  .hero-figure{justify-self:stretch;max-width:720px}
+  .about-grid,.brews-grid{grid-template-columns:1fr;gap:2.5rem}
+  .where-intro{grid-template-columns:1fr;gap:1.25rem}
+  .brews-figure{max-width:409px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid > :first-child{grid-column:1 / -1}
+}
+@media (max-width:640px){
+  body{font-size:1.0625rem}
+  html{scroll-padding-top:80px}
+  .wrap{padding:0 1.15rem}
+  .header-inner{min-height:72px;gap:.6rem}
+  .brand{gap:.55rem}
+  .brand img{width:48px;height:48px}
+  .brand-text{font-size:1.02rem}
+  .brand-text small{display:none}
+  .cta-num{display:none}
+  .header-cta{padding:.55rem .9rem}
+  .section{padding:4.25rem 0}
+  .hero-grid{padding:2.5rem 0 3.5rem;gap:2.25rem}
+  .hero-lead{font-size:1.1rem}
+  .hero .btn-row .btn{flex:1 1 100%}
+  .hero-frame{margin-right:10px}
+  .hero-frame::before{inset:10px -10px -10px 10px}
+  .hero-figure figcaption{margin-top:1.6rem;padding-left:10px}
+  .cards{grid-template-columns:1fr}
+  .events{grid-template-columns:1fr}
+  .event{padding:1.4rem 1.35rem 1.4rem;display:flex;align-items:center;gap:1rem}
+  .event-num{font-size:2rem;margin:0}
+  .contact-grid{grid-template-columns:1fr}
+  .c-wide{grid-column:auto}
+  .footer-grid{grid-template-columns:1fr}
+  .book .btn-row .btn,.where-foot .btn{flex:1 1 100%}
+  .where-foot .btn-row{width:100%}
+}
+@media (max-width:380px){
+  .brand-text{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important;animation:none !important}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"><style id="tova-look">:root{--serif:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--sans:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--radius:22px;--shadow:0 2px 6px rgba(15,23,42,.05), 0 24px 48px -16px rgba(15,23,42,.22)}h1,h2,h3{font-weight:700;letter-spacing:-.03em}a.btn,.btn,button,.button,[class*="btn-"]{border-radius:999px!important}[class*="card"],[class*="panel"],figure,.callout{border-radius:22px!important}</style></head>
+<body><div style="background:#1b2430;color:#fff;text-align:center;font:13px/1.4 system-ui,sans-serif;padding:8px 12px;position:relative;z-index:99999">Website concept prepared by <a href="https://tovadigital.co.nz/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Tova Digital</a> for Rad Roasting Co. This is a preview, not a live website.</div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Rad Roasting Co, back to top">
+      <img src="assets/logo.png" width="120" height="120" alt="Rad Roasting Co logo">
+      <span class="brand-text">Rad Roasting Co<small>The Pop Top · Christchurch</small></span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#brews">The Brews</a></li>
+        <li><a href="#where">Where</a></li>
+        <li><a href="#book">Book Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-gold header-cta" href="tel:+64224640974" aria-label="Call 022 464 0974">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.900.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span>Call<span class="cta-num"> 022 464 0974</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero dark" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Mobile coffee cart · Christchurch</span>
+        <h1 id="hero-title">The Pop Top: Rad Roasting Co coffee <em>on wheels</em> in Christchurch</h1>
+        <p class="hero-lead">She’s not your average coffee cart. The Pop Top pulls bold Rad Roasting Co brews at festivals, gigs, markets, car parks and random corners of Christchurch, and when the stars align she brings Scoundrel tacos hot off the grill.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="tel:+64224640974">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call 022 464 0974
+          </a>
+          <a class="btn btn-ghost" href="mailto:hello@radroastingco.nz?subject=Booking%20The%20Pop%20Top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+            Email to book
+          </a>
+        </div>
+        <p class="hero-note">Wanna book us for your next event? <a href="#book">You’ve come to the right place.</a></p>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-frame">
+          <img src="assets/hero.jpg" width="908" height="583" fetchpriority="high" alt="The Pop Top coffee cart with orange and yellow retro stripes, an espresso machine on the counter and a Rad Roasting Co coffee flag beside it">
+        </div>
+        <figcaption>The Pop Top: loud, proud and built for good times.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stripes" aria-hidden="true"></div>
+
+  <section class="section light" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">About The Pop Top</span>
+        <h2 id="about-title">What is The Pop Top?</h2>
+        <p class="lead">She’s not your average coffee cart.</p>
+        <p>This beast-on-wheels rolls deep with Rad Roasting Co brews and, when the stars align, Scoundrel tacos hot off the grill. She’s loud, proud and built for good times.</p>
+        <p>The Pop Top is the mobile side of Rad Roasting Co, the Christchurch coffee roaster where the brews are bold, the vibes are high and the grind is anything but ordinary. Wherever she parks up, you get that same Rad Roasting Co coffee poured fresh from the cart.</p>
+        <p class="pull">“This is coffee and chaos, mobile-style.”</p>
+      </div>
+      <figure class="about-figure">
+        <img src="assets/x-mwnll3e1-1.jpg" width="1995" height="1330" loading="lazy" decoding="async" alt="A Rad Roasting Co barista in a cap working the espresso machine, with the big orange Rad Roasting Co logo painted on a navy wall behind him">
+        <figcaption>Rad Roasting Co, Christchurch: where the brews are bold and the vibes are high.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section light bg-white" id="brews" aria-labelledby="brews-title">
+    <div class="wrap brews-grid">
+      <figure class="brews-figure">
+        <img src="assets/photo1.jpg" width="409" height="458" loading="lazy" decoding="async" alt="Freshly roasted coffee beans tipped from a Rad Roasting Co roaster into a white bucket">
+      </figure>
+      <div>
+        <span class="eyebrow">Brews &amp; bites</span>
+        <h2 id="brews-title">What will I find at The Pop Top?</h2>
+        <p>Need a caffeine hit? Craving a rogue taco? The Pop Top is all about pulling shots and slinging snacks. Every cup is made with Rad Roasting Co coffee, roasted right here in Christchurch.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Rad Roasting Co brews</h3>
+            <p>Bold coffee from our own roastery, pulled fresh on the cart. The grind is anything but ordinary.</p>
+          </article>
+          <article class="card">
+            <h3>Scoundrel tacos</h3>
+            <p>When the stars align, The Pop Top rolls with Scoundrel tacos hot off the grill.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" id="where" aria-labelledby="where-title">
+    <div class="wrap">
+      <div class="where-intro">
+        <div>
+          <span class="eyebrow">Out and about</span>
+          <h2 id="where-title">Where can I find The Pop Top?</h2>
+        </div>
+        <p>You’ll find The Pop Top pulling shots, slinging snacks and turning heads at festivals, gigs, markets, car parks and random corners of Christchurch where the vibes are right.</p>
+      </div>
+      <p class="events-label">Events on The Pop Top’s list</p>
+      <ul class="events">
+        <li class="event"><span class="event-num" aria-hidden="true">01</span><h3>Rolling Meadows</h3></li>
+        <li class="event"><span class="event-num" aria-hidden="true">02</span><h3>Southern Spice</h3></li>
+        <li class="event"><span class="event-num" aria-hidden="true">03</span><h3>Easter Camp</h3></li>
+        <li class="event"><span class="event-num" aria-hidden="true">04</span><h3>Smoke in the Park</h3></li>
+      </ul>
+      <div class="where-foot">
+        <p>Want to know where she’s headed next? Follow along or give us a call.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="https://www.instagram.com/radroastingco" target="_blank" rel="noopener">Instagram @radroastingco</a>
+          <a class="btn btn-ghost" href="https://www.facebook.com/105133275563467" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stripes thin" aria-hidden="true"></div>
+
+  <section class="section light book" id="book" aria-labelledby="book-title">
+    <div class="wrap book-inner">
+      <img class="book-badge" src="assets/logo.png" width="120" height="120" loading="lazy" alt="Rad Roasting Co round badge logo">
+      <span class="eyebrow">Event bookings</span>
+      <h2 id="book-title">Can I book The Pop Top for my event?</h2>
+      <p class="lead">Wanna book us for your next event? You’ve come to the right place.</p>
+      <p>The Pop Top was built for good times: festivals, gigs, markets and gatherings around Christchurch. Get in touch with your date, location and a little about your event, and we’ll talk you through bringing Rad Roasting Co brews (and maybe Scoundrel tacos) to your crowd.</p>
+      <ul class="book-list" aria-label="Places The Pop Top pops up">
+        <li>Festivals</li>
+        <li>Gigs</li>
+        <li>Markets</li>
+        <li>Car parks</li>
+        <li>Random corners of Christchurch</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-navy" href="mailto:hello@radroastingco.nz?subject=Booking%20The%20Pop%20Top">Email hello@radroastingco.nz</a>
+        <a class="btn btn-outline" href="tel:+64224640974">Call 022 464 0974</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section light bg-white" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">How do I get in touch with Rad Roasting Co?</h2>
+        <p>Need a caffeine hit, craving a rogue taco or keen to book The Pop Top? Call, email or find us in Christchurch.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="c-card">
+          <h3>Call us</h3>
+          <p><a class="c-link c-big" href="tel:+64224640974">022 464 0974</a></p>
+          <p class="c-small">Tap to call from your phone.</p>
+        </div>
+        <div class="c-card">
+          <h3>Email us</h3>
+          <ul class="email-list">
+            <li><a class="c-link" href="mailto:hello@radroastingco.nz">hello@radroastingco.nz</a></li>
+            <li><a class="c-link" href="mailto:hello@radroastingco.com">hello@radroastingco.com</a></li>
+            <li><a class="c-link" href="mailto:sean@scoundrel.nz">sean@scoundrel.nz</a></li>
+          </ul>
+        </div>
+        <div class="c-card">
+          <h3>Find us</h3>
+          <address>
+            <p>Rad Roasting Co<br>375 St Asaph Street<br>Christchurch Central, Christchurch</p>
+          </address>
+          <p><a class="c-link" href="https://www.google.com/maps/search/?api=1&amp;query=375%20St%20Asaph%20Street%2C%20Christchurch%20Central%2C%20Christchurch" target="_blank" rel="noopener">Open in Google Maps</a></p>
+        </div>
+        <div class="c-card c-wide">
+          <h3>When is The Pop Top open?</h3>
+          <p><strong>Opening hours:</strong> The Pop Top is a cart on the move, so we don’t publish set opening hours. Where she parks depends on the festival, gig or market.</p>
+          <p>To check where and when before you head out, call <a class="c-link" href="tel:+64224640974">022 464 0974</a> or look on our Instagram.</p>
+        </div>
+        <div class="c-card">
+          <h3>Follow along</h3>
+          <div class="social">
+            <a href="https://www.instagram.com/radroastingco" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+              Instagram
+            </a>
+            <a href="https://www.facebook.com/105133275563467" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.9c0-.6.4-.9 1-.9z"/></svg>
+              Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" width="120" height="120" loading="lazy" alt="Rad Roasting Co logo">
+        <div>
+          <p class="footer-tag">this is coffee and chaos, mobile‑style</p>
+          <p style="margin:.4rem 0 0">The Pop Top by Rad Roasting Co, Christchurch</p>
+        </div>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#about">About The Pop Top</a></li>
+          <li><a href="#where">Where to find us</a></li>
+          <li><a href="#book">Book for an event</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="tel:+64224640974">022 464 0974</a></li>
+          <li><a href="mailto:hello@radroastingco.nz">hello@radroastingco.nz</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=375%20St%20Asaph%20Street%2C%20Christchurch%20Central%2C%20Christchurch" target="_blank" rel="noopener">375 St Asaph Street, Christchurch Central</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Rad Roasting Co. All rights reserved.</p>
+      <p>Website by Tova Digital</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle=document.querySelector('.menu-toggle');
+  var nav=document.getElementById('site-nav');
+  if(!toggle||!nav)return;
+  function setOpen(open){
+    nav.classList.toggle('open',open);
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.setAttribute('aria-label',open?'Close menu':'Open menu');
+  }
+  toggle.addEventListener('click',function(){
+    setOpen(toggle.getAttribute('aria-expanded')!=='true');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.closest('a'))setOpen(false);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&nav.classList.contains('open')){setOpen(false);toggle.focus();}
+  });
+  document.addEventListener('click',function(e){
+    if(nav.classList.contains('open')&&!nav.contains(e.target)&&!toggle.contains(e.target))setOpen(false);
+  });
+  window.addEventListener('resize',function(){
+    if(window.innerWidth>920&&nav.classList.contains('open'))setOpen(false);
+  });
+})();
+</script>
+</body>
+</html>
